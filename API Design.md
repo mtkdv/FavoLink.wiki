@@ -39,7 +39,7 @@ HTTP メソッドとエンドポイントを一語で表せる API アクショ�
 - データのキャッシュ管理に使用される`queryKey`
 - `useQuery`, `useMutation`をラップしたカスタムフック名
 
-> 👉 [useGetProfile.ts](/src/hooks/useGetProfile.ts)
+> 👉 [useGetProfile.ts](https://github.com/mtkdv/FavoLink/blob/main/src/hooks/useGetProfile.ts)
 
 ```ts
 export const useGetProfile = () => {
