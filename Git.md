@@ -1,11 +1,11 @@
-## ブランチ戦略
+# ブランチ戦略
 
 ブランチは `main`, `staging`, `develop` に分けました。<br>
 作業時は`develop`をベースにブランチを切り、作業終了後に`develop`に対してプルリクを作成します。<br>
 `main`と`staging`は、それぞれ Vercel の本番環境とプレビュー環境に紐づけています。<br>
 `develop`から`staging`、`staging`から`main`に対してプルリクをし、マージされたら Vercel のそれぞれの環境に自動でデプロイされるように設定しました。
 
-## コミットメッセージ
+# コミットメッセージ
 
 コミットメッセージの記述方法には[git-cz](https://github.com/streamich/git-cz)を使用しました。<br>
 git-cz は対話形式でメッセージを記述して、コミットを作成できるツールです。<br>
